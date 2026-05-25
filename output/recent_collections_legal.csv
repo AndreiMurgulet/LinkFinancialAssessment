@@ -1,0 +1,444 @@
+account_id,name,address,queue,status,changed_datetime
+64713,John Johnson,"87 Oak Street, Belfast",COLLECTIONS,CANCEL4,2025-11-26 13:36:37
+21415,David Jones,"172 Maple Avenue, Kilkenny",COLLECTIONS,CASSIST2,2025-11-26 09:39:41
+82269,Maria Martinez,"175 Oak Street, Galway",LEGAL,LEG VERIF 2,2025-11-26 09:31:40
+34002,James Johnson,"200 Oak Street, Waterford",COLLECTIONS,CANCEL4,2025-11-24 13:04:40
+95232,John Rodriguez,"124 Sunset Boulevard, Limerick",LEGAL,LEG VERIF 2,2025-11-24 10:58:36
+94638,David Wilson,"139 Cedar Lane, Cork",COLLECTIONS,PRIME,2025-11-24 02:04:46
+21453,John Garcia,"90 Sunset Boulevard, Waterford",LEGAL,LEG VERIF 2,2025-11-23 18:14:03
+17346,Daniel Wilson,"37 Riverside Drive, Limerick",COLLECTIONS,CANCEL4,2025-11-23 12:22:31
+19523,Michael Wilson,"179 Elm Street, Sligo",COLLECTIONS,CANCEL4,2025-11-23 04:13:42
+40198,Alex Williams,"6 Maple Avenue, Kilkenny",COLLECTIONS,CANCEL4,2025-11-23 03:15:51
+88333,Olivia Brown,"145 Riverside Drive, Belfast",LEGAL,LEG VERIF 2,2025-11-22 21:47:44
+77356,Daniel Martinez,"158 Oak Street, Sligo",COLLECTIONS,PRIME_D,2025-11-21 17:50:38
+16077,Alex Jones,"35 Riverside Drive, Waterford",LEGAL,LEG VERIF 2,2025-11-21 16:18:50
+90540,Maria Brown,"8 Maple Avenue, Galway",LEGAL,LEG_TIT,2025-11-20 18:41:37
+37781,David Wilson,"105 Riverside Drive, Belfast",LEGAL,LEG VERIF 1,2025-11-20 13:58:43
+17993,Alex Smith,"170 Sunset Boulevard, Belfast",COLLECTIONS,CASSIST2,2025-11-20 12:01:04
+17320,Maria Martinez,"117 Sunset Boulevard, Belfast",COLLECTIONS,CASSIST2,2025-11-20 11:52:32
+64246,Laura Smith,"182 Riverside Drive, Galway",LEGAL,LEG_NOT,2025-11-20 10:02:19
+86650,David Rodriguez,"156 Sunset Boulevard, Kilkenny",COLLECTIONS,CASSIST2,2025-11-20 09:47:26
+22047,James Jones,"37 Sunset Boulevard, Belfast",LEGAL,HOLD FO,2025-11-20 02:24:24
+11336,Emma Smith,"64 Pine Road, Sligo",LEGAL,HOLD FO,2025-11-19 18:37:00
+58244,Emma Wilson,"6 Hillcrest Road, Limerick",COLLECTIONS,PRIME_D,2025-11-19 16:09:34
+97661,Laura Williams,"148 Oak Street, Limerick",LEGAL,LEG_TIT,2025-11-19 11:44:12
+83620,David Wilson,"122 Pine Road, Waterford",COLLECTIONS,PRIME,2025-11-19 08:01:28
+51596,James Rodriguez,"150 Oak Street, Sligo",LEGAL,LEG_NOT,2025-11-19 01:50:55
+91435,David Smith,"2 Sunset Boulevard, Dublin",LEGAL,HOLD FO,2025-11-19 00:32:51
+67443,Sarah Brown,"134 Cedar Lane, Galway",LEGAL,LEG_TIT,2025-11-18 13:43:23
+93496,Emma Miller,"55 Sunset Boulevard, Sligo",COLLECTIONS,CASSIST2,2025-11-16 07:45:22
+67396,Maria Johnson,"32 Riverside Drive, Sligo",COLLECTIONS,CASSIST2,2025-11-16 02:19:57
+72278,Laura Davis,"100 Cedar Lane, Limerick",COLLECTIONS,PAY OVER,2025-11-16 01:55:19
+74894,Emma Garcia,"190 Sunset Boulevard, Belfast",LEGAL,LEG VERIF 1,2025-11-16 00:15:49
+86347,Michael Johnson,"31 Pine Road, Galway",LEGAL,HOLD FO,2025-11-15 23:06:15
+35919,Olivia Rodriguez,"168 Elm Street, Belfast",COLLECTIONS,PRIME,2025-11-14 18:16:44
+51089,Laura Garcia,"41 Maple Avenue, Galway",COLLECTIONS,CANCEL4,2025-11-14 16:15:03
+43314,Michael Miller,"13 Elm Street, Belfast",COLLECTIONS,PRIME,2025-11-14 15:41:23
+66463,John Wilson,"104 Sunset Boulevard, Kilkenny",LEGAL,HOLD FO,2025-11-14 14:45:49
+88060,David Johnson,"107 Pine Road, Waterford",COLLECTIONS,PAY OVER,2025-11-14 05:20:21
+90467,Laura Williams,"8 Maple Avenue, Galway",COLLECTIONS,TELSOLUTIONS1,2025-11-12 22:00:35
+25073,John Davis,"156 Elm Street, Galway",LEGAL,LEG VERIF 2,2025-11-12 13:16:57
+73980,Laura Martinez,"92 Cedar Lane, Limerick",COLLECTIONS,CANCEL4,2025-11-11 20:30:43
+95291,Michael Garcia,"159 Oak Street, Sligo",LEGAL,LEG VERIF 1,2025-11-11 16:46:05
+69833,Laura Garcia,"200 Hillcrest Road, Kilkenny",COLLECTIONS,CANCEL2,2025-11-11 16:04:49
+44502,Maria Williams,"27 Elm Street, Kilkenny",COLLECTIONS,CANCEL4,2025-11-11 07:34:16
+11356,Maria Williams,"147 Oak Street, Galway",LEGAL,LEG VERIF 2,2025-11-11 05:34:49
+42494,Olivia Rodriguez,"146 Pine Road, Waterford",COLLECTIONS,PRIME,2025-11-10 23:49:33
+19986,Alex Smith,"130 Oak Street, Galway",LEGAL,LEG_NOT,2025-11-10 05:18:49
+97730,Olivia Smith,"186 Sunset Boulevard, Limerick",LEGAL,HOLD FO,2025-11-10 01:04:33
+77513,Laura Smith,"35 Hillcrest Road, Belfast",COLLECTIONS,CASSIST2,2025-11-09 23:48:53
+93890,Maria Smith,"163 Riverside Drive, Cork",COLLECTIONS,PAY OVER,2025-11-09 22:15:38
+33376,Emma Smith,"35 Sunset Boulevard, Kilkenny",COLLECTIONS,PAY OVER,2025-11-09 21:49:27
+57663,John Johnson,"101 Oak Street, Belfast",LEGAL,LEG_TIT,2025-11-09 19:41:46
+85466,David Williams,"131 Cedar Lane, Dublin",LEGAL,HOLD FO,2025-11-09 18:50:37
+89176,Sarah Johnson,"105 Cedar Lane, Galway",COLLECTIONS,CANCEL4,2025-11-09 18:07:38
+10869,John Williams,"5 Hillcrest Road, Dublin",COLLECTIONS,CANCEL4,2025-11-09 13:39:45
+11352,Alex Johnson,"38 Hillcrest Road, Sligo",LEGAL,LEG_TIT,2025-11-09 01:06:17
+58434,James Rodriguez,"134 Maple Avenue, Belfast",COLLECTIONS,PAY OVER,2025-11-08 23:22:00
+70219,John Johnson,"59 Maple Avenue, Sligo",COLLECTIONS,PRIME,2025-11-08 09:06:00
+82487,Daniel Miller,"195 Riverside Drive, Belfast",LEGAL,LEG VERIF 2,2025-11-08 04:49:58
+94193,David Rodriguez,"28 Cedar Lane, Sligo",LEGAL,HOLD FO,2025-11-07 19:11:35
+13664,Emma Wilson,"1 Cedar Lane, Galway",LEGAL,LEG VERIF 1,2025-11-07 15:43:36
+73732,Laura Williams,"139 Maple Avenue, Galway",LEGAL,LEG VERIF 1,2025-11-06 19:11:30
+94714,Sophia Brown,"85 Cedar Lane, Dublin",COLLECTIONS,PRIME_D,2025-11-06 18:22:55
+41979,Daniel Williams,"168 Elm Street, Cork",COLLECTIONS,CASSIST2,2025-11-06 10:01:46
+27620,Daniel Wilson,"79 Sunset Boulevard, Sligo",COLLECTIONS,TELSOLUTIONS4,2025-11-06 08:38:52
+31233,Daniel Wilson,"55 Maple Avenue, Waterford",COLLECTIONS,CASSIST2,2025-11-05 16:00:36
+61279,Maria Smith,"51 Maple Avenue, Dublin",LEGAL,LEG VERIF 1,2025-11-05 10:25:53
+55047,James Martinez,"78 Pine Road, Waterford",LEGAL,LEG VERIF 1,2025-11-05 06:30:46
+63285,Sarah Williams,"159 Oak Street, Cork",LEGAL,LEG_TIT,2025-11-04 15:07:19
+30943,Sarah Brown,"85 Sunset Boulevard, Dublin",COLLECTIONS,CANCEL2,2025-11-04 04:16:28
+19099,Michael Smith,"93 Pine Road, Waterford",LEGAL,LEG_TIT,2025-11-03 17:03:19
+95324,Emma Brown,"136 Cedar Lane, Sligo",LEGAL,LEG_NOT,2025-11-03 13:50:55
+47933,Emma Brown,"79 Elm Street, Kilkenny",COLLECTIONS,CANCEL4,2025-11-01 22:44:48
+45539,James Johnson,"88 Maple Avenue, Sligo",LEGAL,HOLD FO,2025-11-01 16:04:29
+43882,David Smith,"20 Sunset Boulevard, Belfast",COLLECTIONS,CASSIST2,2025-11-01 07:56:52
+35227,Emma Brown,"44 Hillcrest Road, Sligo",COLLECTIONS,CANCEL4,2025-11-01 03:33:35
+46662,Michael Johnson,"87 Elm Street, Kilkenny",LEGAL,HOLD FO,2025-10-31 19:59:08
+72758,Emma Brown,"197 Oak Street, Dublin",COLLECTIONS,PRIME,2025-10-31 15:43:42
+76500,John Garcia,"176 Sunset Boulevard, Cork",LEGAL,HOLD FO,2025-10-31 12:11:54
+85557,James Smith,"69 Oak Street, Kilkenny",LEGAL,LEG_TIT,2025-10-31 11:58:57
+91658,Olivia Davis,"106 Cedar Lane, Sligo",COLLECTIONS,TELSOLUTIONS1,2025-10-31 00:47:39
+59399,Michael Jones,"5 Hillcrest Road, Kilkenny",COLLECTIONS,PRIME,2025-10-29 07:39:56
+30817,Daniel Johnson,"134 Hillcrest Road, Limerick",LEGAL,LEG_TIT,2025-10-28 20:26:40
+52137,David Brown,"158 Cedar Lane, Sligo",COLLECTIONS,CANCEL2,2025-10-27 10:15:50
+56961,John Brown,"83 Riverside Drive, Galway",COLLECTIONS,TELSOLUTIONS1,2025-10-27 07:50:05
+44289,Michael Miller,"68 Riverside Drive, Galway",LEGAL,LEG VERIF 1,2025-10-27 06:29:00
+15248,Maria Martinez,"86 Elm Street, Belfast",LEGAL,LEG VERIF 2,2025-10-25 18:55:58
+17880,Emma Davis,"52 Pine Road, Cork",COLLECTIONS,CANCEL2,2025-10-25 15:59:56
+27482,Sophia Smith,"93 Elm Street, Dublin",LEGAL,LEG_NOT,2025-10-25 07:57:38
+97132,Sophia Jones,"183 Oak Street, Belfast",LEGAL,LEG_TIT,2025-10-25 04:36:09
+58892,Maria Johnson,"192 Cedar Lane, Dublin",LEGAL,LEG VERIF 2,2025-10-25 03:07:26
+47103,Daniel Davis,"33 Pine Road, Sligo",COLLECTIONS,PAY OVER,2025-10-22 05:45:19
+89178,Daniel Garcia,"76 Cedar Lane, Galway",COLLECTIONS,PAY OVER,2025-10-21 18:47:19
+82324,David Smith,"60 Maple Avenue, Limerick",LEGAL,LEG VERIF 2,2025-10-21 09:33:01
+26686,James Johnson,"43 Riverside Drive, Waterford",LEGAL,LEG_TIT,2025-10-21 06:44:06
+86543,Sophia Davis,"180 Hillcrest Road, Belfast",LEGAL,LEG VERIF 2,2025-10-20 04:21:21
+50515,Sarah Miller,"153 Pine Road, Limerick",LEGAL,LEG VERIF 1,2025-10-20 02:39:49
+67701,Alex Brown,"116 Maple Avenue, Waterford",COLLECTIONS,TELSOLUTIONS4,2025-10-20 02:23:33
+15757,Sophia Williams,"79 Sunset Boulevard, Dublin",COLLECTIONS,TELSOLUTIONS1,2025-10-20 00:56:36
+94400,Michael Miller,"104 Cedar Lane, Dublin",LEGAL,LEG VERIF 1,2025-10-20 00:01:10
+20307,James Williams,"149 Riverside Drive, Limerick",COLLECTIONS,CASSIST2,2025-10-19 19:38:50
+14671,Michael Rodriguez,"133 Pine Road, Sligo",LEGAL,LEG VERIF 2,2025-10-19 12:00:29
+62495,Olivia Miller,"154 Elm Street, Limerick",COLLECTIONS,CANCEL4,2025-10-19 10:31:47
+39175,Laura Wilson,"123 Elm Street, Kilkenny",COLLECTIONS,CASSIST2,2025-10-18 15:26:00
+20507,Olivia Rodriguez,"17 Maple Avenue, Dublin",LEGAL,HOLD FO,2025-10-18 02:33:31
+34223,Sophia Davis,"55 Riverside Drive, Belfast",LEGAL,LEG VERIF 2,2025-10-18 00:12:49
+85173,Emma Martinez,"141 Sunset Boulevard, Cork",LEGAL,LEG_TIT,2025-10-17 05:29:11
+90213,Laura Smith,"33 Riverside Drive, Kilkenny",COLLECTIONS,PRIME_D,2025-10-16 14:23:16
+47532,Sophia Jones,"89 Riverside Drive, Sligo",COLLECTIONS,CASSIST2,2025-10-14 22:32:07
+91710,Olivia Williams,"53 Sunset Boulevard, Limerick",LEGAL,LEG_TIT,2025-10-14 22:04:04
+97989,David Williams,"177 Pine Road, Kilkenny",LEGAL,HOLD FO,2025-10-13 15:51:39
+78078,John Miller,"48 Riverside Drive, Limerick",COLLECTIONS,CANCEL2,2025-10-12 11:06:11
+86015,Sarah Miller,"151 Sunset Boulevard, Kilkenny",LEGAL,LEG_TIT,2025-10-10 19:40:45
+27800,Olivia Davis,"28 Sunset Boulevard, Waterford",LEGAL,LEG_NOT,2025-10-08 23:58:04
+42252,Sophia Johnson,"150 Sunset Boulevard, Kilkenny",COLLECTIONS,TELSOLUTIONS4,2025-10-08 19:42:49
+44060,Sarah Davis,"151 Cedar Lane, Kilkenny",LEGAL,LEG_NOT,2025-10-08 16:10:53
+27223,Sophia Rodriguez,"165 Cedar Lane, Kilkenny",COLLECTIONS,TELSOLUTIONS1,2025-10-08 07:58:10
+81469,Sarah Johnson,"130 Elm Street, Belfast",LEGAL,LEG_NOT,2025-10-08 05:36:13
+28504,Maria Jones,"169 Oak Street, Sligo",COLLECTIONS,PAY OVER,2025-10-07 16:11:11
+47862,James Williams,"77 Riverside Drive, Galway",LEGAL,LEG_NOT,2025-10-06 11:16:02
+26742,Laura Miller,"18 Maple Avenue, Waterford",COLLECTIONS,PRIME_D,2025-10-06 09:31:55
+37988,Olivia Martinez,"80 Sunset Boulevard, Belfast",COLLECTIONS,TELSOLUTIONS4,2025-10-06 06:44:39
+26232,Daniel Davis,"106 Pine Road, Belfast",COLLECTIONS,PRIME_D,2025-10-06 01:40:15
+55044,Emma Wilson,"74 Riverside Drive, Galway",LEGAL,HOLD FO,2025-10-05 07:57:50
+95599,Michael Wilson,"70 Maple Avenue, Sligo",LEGAL,LEG VERIF 1,2025-10-04 21:05:07
+87921,Alex Brown,"3 Hillcrest Road, Galway",LEGAL,LEG_TIT,2025-10-04 04:58:03
+11916,John Miller,"42 Cedar Lane, Kilkenny",COLLECTIONS,PAY OVER,2025-10-04 03:40:59
+64136,Laura Garcia,"146 Cedar Lane, Sligo",COLLECTIONS,PRIME_D,2025-10-03 20:42:15
+19372,Michael Johnson,"33 Maple Avenue, Belfast",COLLECTIONS,PAY OVER,2025-10-03 09:46:32
+77426,Alex Miller,"136 Elm Street, Dublin",LEGAL,LEG_NOT,2025-10-03 03:13:23
+43403,Laura Brown,"183 Hillcrest Road, Dublin",LEGAL,LEG_TIT,2025-10-02 19:09:02
+21399,David Williams,"41 Pine Road, Sligo",LEGAL,LEG VERIF 1,2025-10-01 21:08:22
+29836,John Johnson,"74 Sunset Boulevard, Waterford",COLLECTIONS,TELSOLUTIONS4,2025-10-01 16:22:53
+85869,Sarah Miller,"159 Pine Road, Sligo",COLLECTIONS,CANCEL2,2025-10-01 02:26:49
+98849,Laura Wilson,"152 Oak Street, Cork",COLLECTIONS,TELSOLUTIONS1,2025-09-30 06:20:07
+88716,Emma Rodriguez,"113 Cedar Lane, Galway",COLLECTIONS,CASSIST2,2025-09-28 14:06:26
+98254,Sarah Rodriguez,"3 Pine Road, Sligo",LEGAL,LEG VERIF 1,2025-09-27 12:16:40
+10585,Michael Davis,"71 Riverside Drive, Belfast",COLLECTIONS,PAY OVER,2025-09-26 16:08:37
+84256,Sarah Brown,"185 Elm Street, Waterford",COLLECTIONS,TELSOLUTIONS4,2025-09-24 21:15:33
+13883,David Smith,"74 Sunset Boulevard, Cork",COLLECTIONS,PAY OVER,2025-09-24 12:09:08
+61708,John Davis,"142 Elm Street, Dublin",LEGAL,LEG_NOT,2025-09-23 22:57:38
+18486,Olivia Rodriguez,"20 Oak Street, Dublin",LEGAL,LEG VERIF 1,2025-09-22 14:57:12
+28442,Emma Rodriguez,"145 Elm Street, Dublin",LEGAL,LEG_TIT,2025-09-22 10:55:37
+60840,James Miller,"74 Riverside Drive, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-09-22 05:11:19
+32552,Sophia Smith,"145 Cedar Lane, Cork",LEGAL,HOLD FO,2025-09-22 00:01:16
+68126,Olivia Davis,"162 Maple Avenue, Limerick",COLLECTIONS,PAY OVER,2025-09-21 15:58:50
+27543,John Jones,"90 Elm Street, Kilkenny",COLLECTIONS,TELSOLUTIONS1,2025-09-21 13:10:37
+59505,Daniel Wilson,"113 Pine Road, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-09-21 00:49:38
+91402,Alex Rodriguez,"161 Hillcrest Road, Dublin",LEGAL,LEG_NOT,2025-09-20 20:22:00
+35504,Daniel Garcia,"53 Cedar Lane, Kilkenny",COLLECTIONS,PAY OVER,2025-09-20 01:49:36
+62595,Sarah Davis,"25 Pine Road, Sligo",LEGAL,LEG_NOT,2025-09-17 21:59:44
+95274,Laura Jones,"120 Maple Avenue, Kilkenny",LEGAL,HOLD FO,2025-09-17 08:57:24
+51216,Olivia Martinez,"180 Pine Road, Waterford",LEGAL,LEG_TIT,2025-09-17 02:56:02
+54296,Alex Garcia,"135 Oak Street, Belfast",COLLECTIONS,CANCEL2,2025-09-16 18:55:50
+74104,Sarah Rodriguez,"106 Riverside Drive, Kilkenny",COLLECTIONS,CANCEL4,2025-09-16 18:35:35
+61934,Sarah Johnson,"36 Maple Avenue, Cork",COLLECTIONS,CANCEL2,2025-09-16 13:07:35
+37744,Sophia Miller,"115 Oak Street, Limerick",COLLECTIONS,CANCEL2,2025-09-16 02:52:34
+32283,James Johnson,"41 Pine Road, Cork",LEGAL,LEG VERIF 1,2025-09-15 15:08:39
+59940,James Smith,"74 Elm Street, Kilkenny",COLLECTIONS,TELSOLUTIONS1,2025-09-15 07:46:43
+34083,Michael Davis,"37 Hillcrest Road, Cork",LEGAL,LEG_TIT,2025-09-15 07:33:37
+52436,Michael Rodriguez,"82 Elm Street, Waterford",COLLECTIONS,TELSOLUTIONS4,2025-09-14 16:38:28
+13484,Maria Davis,"129 Cedar Lane, Galway",LEGAL,LEG VERIF 2,2025-09-14 09:54:05
+31658,Alex Wilson,"73 Riverside Drive, Cork",COLLECTIONS,PAY OVER,2025-09-14 04:51:50
+99755,Michael Johnson,"45 Pine Road, Kilkenny",LEGAL,LEG_NOT,2025-09-13 20:48:45
+95157,Emma Jones,"67 Elm Street, Galway",COLLECTIONS,PRIME_D,2025-09-13 14:30:23
+61582,David Garcia,"77 Riverside Drive, Belfast",LEGAL,HOLD FO,2025-09-13 13:53:42
+33347,David Jones,"157 Sunset Boulevard, Sligo",LEGAL,LEG VERIF 1,2025-09-13 13:23:57
+63368,John Johnson,"56 Elm Street, Limerick",COLLECTIONS,PRIME_D,2025-09-13 08:45:27
+65559,Sophia Miller,"7 Maple Avenue, Kilkenny",COLLECTIONS,CANCEL4,2025-09-13 01:09:40
+66787,Alex Rodriguez,"26 Elm Street, Sligo",COLLECTIONS,PAY OVER,2025-09-11 21:53:44
+19413,Sophia Jones,"52 Sunset Boulevard, Limerick",COLLECTIONS,PAY OVER,2025-09-11 17:03:49
+98909,Michael Rodriguez,"83 Maple Avenue, Limerick",LEGAL,LEG_NOT,2025-09-11 15:10:28
+39629,Michael Jones,"178 Cedar Lane, Sligo",LEGAL,LEG_TIT,2025-09-11 01:43:26
+71242,James Davis,"9 Hillcrest Road, Kilkenny",LEGAL,LEG VERIF 1,2025-09-09 04:41:23
+31903,Alex Brown,"183 Cedar Lane, Waterford",COLLECTIONS,TELSOLUTIONS1,2025-09-08 07:51:06
+31933,David Williams,"15 Elm Street, Cork",COLLECTIONS,TELSOLUTIONS4,2025-09-08 02:15:28
+31527,Sarah Garcia,"145 Oak Street, Kilkenny",COLLECTIONS,TELSOLUTIONS1,2025-09-07 19:33:32
+14567,Sophia Davis,"52 Elm Street, Belfast",COLLECTIONS,CASSIST2,2025-09-07 08:44:58
+86556,Michael Brown,"113 Elm Street, Kilkenny",COLLECTIONS,PAY OVER,2025-09-07 01:08:41
+27497,John Garcia,"165 Maple Avenue, Limerick",COLLECTIONS,CANCEL2,2025-09-06 19:40:15
+78633,James Davis,"20 Maple Avenue, Waterford",LEGAL,LEG_TIT,2025-09-06 14:44:25
+80451,Sophia Wilson,"3 Hillcrest Road, Cork",LEGAL,LEG_NOT,2025-09-05 16:25:31
+37628,Maria Johnson,"30 Pine Road, Cork",LEGAL,LEG_NOT,2025-09-03 22:36:52
+95997,Michael Martinez,"118 Elm Street, Waterford",COLLECTIONS,CANCEL2,2025-09-03 22:02:53
+82789,Maria Garcia,"57 Oak Street, Galway",COLLECTIONS,CANCEL2,2025-09-03 14:37:58
+13416,Emma Wilson,"58 Pine Road, Dublin",COLLECTIONS,PRIME,2025-09-03 12:50:09
+91712,Maria Martinez,"181 Maple Avenue, Dublin",COLLECTIONS,TELSOLUTIONS4,2025-09-03 01:56:47
+89313,Olivia Williams,"72 Sunset Boulevard, Sligo",COLLECTIONS,TELSOLUTIONS1,2025-09-01 20:55:34
+57074,James Jones,"76 Sunset Boulevard, Dublin",COLLECTIONS,PRIME,2025-09-01 20:18:56
+77524,Maria Martinez,"55 Elm Street, Sligo",LEGAL,HOLD FO,2025-09-01 11:09:19
+10506,David Jones,"106 Pine Road, Waterford",LEGAL,LEG VERIF 2,2025-09-01 10:40:46
+74670,Laura Rodriguez,"189 Maple Avenue, Galway",LEGAL,LEG VERIF 2,2025-09-01 00:38:01
+39643,Emma Davis,"33 Elm Street, Cork",LEGAL,HOLD FO,2025-08-31 17:42:09
+26696,Sarah Rodriguez,"73 Maple Avenue, Kilkenny",LEGAL,LEG_TIT,2025-08-31 16:04:45
+32998,James Wilson,"1 Elm Street, Galway",LEGAL,HOLD FO,2025-08-30 06:40:11
+94706,Alex Davis,"55 Elm Street, Galway",COLLECTIONS,PRIME_D,2025-08-29 18:04:24
+46992,James Williams,"15 Cedar Lane, Dublin",LEGAL,LEG VERIF 1,2025-08-28 05:35:10
+51246,Sarah Williams,"142 Oak Street, Limerick",COLLECTIONS,PRIME,2025-08-26 20:32:13
+45495,Michael Smith,"140 Elm Street, Kilkenny",COLLECTIONS,TELSOLUTIONS4,2025-08-26 19:41:50
+52017,Maria Wilson,"152 Riverside Drive, Sligo",LEGAL,LEG_NOT,2025-08-26 15:03:35
+60663,Maria Smith,"86 Hillcrest Road, Cork",LEGAL,HOLD FO,2025-08-26 09:56:53
+78528,Laura Rodriguez,"120 Pine Road, Belfast",COLLECTIONS,PRIME,2025-08-26 09:56:21
+27789,Laura Johnson,"199 Riverside Drive, Limerick",COLLECTIONS,PRIME_D,2025-08-26 09:34:12
+83051,James Miller,"200 Hillcrest Road, Waterford",COLLECTIONS,PRIME,2025-08-26 06:24:49
+21489,Daniel Jones,"50 Riverside Drive, Galway",LEGAL,LEG VERIF 2,2025-08-26 02:12:51
+90869,David Jones,"143 Sunset Boulevard, Waterford",LEGAL,LEG_TIT,2025-08-25 19:18:22
+91678,Laura Garcia,"104 Cedar Lane, Waterford",COLLECTIONS,PRIME_D,2025-08-25 15:08:56
+52609,Sophia Brown,"53 Pine Road, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-08-25 02:51:43
+72838,Laura Martinez,"18 Elm Street, Waterford",LEGAL,LEG VERIF 1,2025-08-25 00:50:10
+86013,Daniel Smith,"124 Sunset Boulevard, Belfast",COLLECTIONS,PRIME,2025-08-24 06:53:12
+22367,Maria Martinez,"51 Elm Street, Dublin",COLLECTIONS,PRIME_D,2025-08-24 00:58:46
+84455,Daniel Smith,"118 Maple Avenue, Galway",COLLECTIONS,TELSOLUTIONS4,2025-08-23 18:24:32
+14117,Sophia Jones,"44 Cedar Lane, Dublin",COLLECTIONS,PRIME_D,2025-08-21 12:05:58
+92221,David Garcia,"125 Sunset Boulevard, Sligo",LEGAL,HOLD FO,2025-08-21 02:05:12
+92255,Sophia Martinez,"67 Maple Avenue, Sligo",LEGAL,LEG VERIF 1,2025-08-18 07:25:49
+48606,John Martinez,"33 Elm Street, Waterford",LEGAL,HOLD FO,2025-08-18 05:27:59
+94751,Emma Rodriguez,"158 Maple Avenue, Kilkenny",LEGAL,LEG VERIF 2,2025-08-17 18:42:27
+40659,Sophia Rodriguez,"173 Sunset Boulevard, Kilkenny",LEGAL,LEG_TIT,2025-08-16 08:20:20
+11449,Daniel Miller,"6 Hillcrest Road, Waterford",COLLECTIONS,CASSIST2,2025-08-16 01:20:26
+86693,James Jones,"164 Cedar Lane, Kilkenny",LEGAL,LEG VERIF 2,2025-08-13 15:19:04
+38921,David Rodriguez,"132 Pine Road, Belfast",COLLECTIONS,TELSOLUTIONS4,2025-08-12 18:29:45
+85441,John Garcia,"125 Hillcrest Road, Sligo",COLLECTIONS,CASSIST2,2025-08-11 20:56:23
+65428,David Jones,"35 Hillcrest Road, Limerick",LEGAL,LEG_TIT,2025-08-11 16:13:54
+77262,Daniel Garcia,"46 Sunset Boulevard, Limerick",COLLECTIONS,CANCEL2,2025-08-11 06:13:42
+68861,Emma Rodriguez,"115 Sunset Boulevard, Cork",LEGAL,LEG_TIT,2025-08-11 05:36:59
+59639,Emma Miller,"19 Riverside Drive, Dublin",LEGAL,LEG_TIT,2025-08-11 02:47:06
+48354,Michael Smith,"186 Sunset Boulevard, Kilkenny",LEGAL,LEG VERIF 2,2025-08-11 00:35:24
+63099,Alex Martinez,"170 Elm Street, Kilkenny",COLLECTIONS,CANCEL4,2025-08-10 20:18:12
+23382,David Garcia,"142 Hillcrest Road, Galway",LEGAL,LEG VERIF 1,2025-08-10 02:04:26
+77535,Michael Johnson,"25 Maple Avenue, Sligo",COLLECTIONS,CANCEL2,2025-08-09 21:48:50
+77395,Olivia Jones,"178 Riverside Drive, Kilkenny",LEGAL,LEG VERIF 1,2025-08-09 07:13:20
+19675,James Davis,"154 Hillcrest Road, Dublin",LEGAL,LEG VERIF 1,2025-08-09 03:44:39
+12247,Laura Smith,"200 Pine Road, Dublin",COLLECTIONS,PAY OVER,2025-08-09 02:48:48
+86646,Sarah Williams,"29 Hillcrest Road, Galway",COLLECTIONS,PAY OVER,2025-08-08 23:30:24
+45393,Emma Wilson,"84 Sunset Boulevard, Galway",COLLECTIONS,CANCEL4,2025-08-08 02:06:34
+73634,Daniel Johnson,"43 Hillcrest Road, Waterford",LEGAL,LEG VERIF 2,2025-08-07 20:24:41
+53016,Laura Johnson,"197 Oak Street, Belfast",COLLECTIONS,TELSOLUTIONS4,2025-08-07 03:59:12
+74699,John Williams,"171 Riverside Drive, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-08-07 00:26:44
+90725,David Williams,"35 Oak Street, Cork",LEGAL,LEG VERIF 1,2025-08-06 14:01:45
+54275,Alex Jones,"90 Oak Street, Sligo",COLLECTIONS,PRIME_D,2025-08-05 22:50:05
+83776,Maria Smith,"105 Pine Road, Kilkenny",LEGAL,LEG VERIF 1,2025-08-05 00:45:01
+34177,Sarah Jones,"63 Hillcrest Road, Limerick",LEGAL,LEG_TIT,2025-08-04 17:40:53
+52697,Sarah Davis,"39 Hillcrest Road, Sligo",COLLECTIONS,PAY OVER,2025-08-04 01:43:08
+39116,Olivia Johnson,"62 Oak Street, Cork",LEGAL,LEG_TIT,2025-08-03 20:52:07
+35401,John Miller,"164 Sunset Boulevard, Belfast",LEGAL,LEG_NOT,2025-08-03 20:36:05
+16628,Sarah Rodriguez,"164 Pine Road, Galway",COLLECTIONS,CANCEL4,2025-08-03 01:17:21
+62345,Laura Miller,"189 Cedar Lane, Cork",COLLECTIONS,PRIME_D,2025-08-02 09:00:00
+25733,David Brown,"63 Sunset Boulevard, Kilkenny",LEGAL,LEG VERIF 1,2025-08-02 08:20:00
+93774,James Jones,"97 Elm Street, Waterford",COLLECTIONS,CASSIST2,2025-08-02 02:07:57
+75042,Sophia Jones,"52 Cedar Lane, Limerick",COLLECTIONS,CASSIST2,2025-08-01 16:19:50
+64070,Laura Davis,"42 Elm Street, Galway",LEGAL,LEG VERIF 1,2025-07-31 19:55:37
+30746,Alex Miller,"32 Oak Street, Cork",COLLECTIONS,CANCEL2,2025-07-31 18:35:22
+68484,Michael Wilson,"53 Elm Street, Kilkenny",LEGAL,LEG_NOT,2025-07-31 10:03:11
+53131,Emma Garcia,"41 Elm Street, Sligo",LEGAL,HOLD FO,2025-07-31 07:31:59
+71125,John Brown,"136 Maple Avenue, Kilkenny",COLLECTIONS,CANCEL2,2025-07-31 02:44:02
+46545,David Davis,"101 Sunset Boulevard, Waterford",COLLECTIONS,PAY OVER,2025-07-28 17:35:24
+36313,David Smith,"102 Sunset Boulevard, Sligo",COLLECTIONS,PRIME_D,2025-07-28 14:49:00
+14961,John Davis,"179 Riverside Drive, Dublin",COLLECTIONS,PRIME_D,2025-07-28 14:20:07
+25000,Maria Martinez,"48 Elm Street, Galway",COLLECTIONS,TELSOLUTIONS1,2025-07-28 11:24:09
+26168,Maria Williams,"120 Cedar Lane, Belfast",COLLECTIONS,PRIME,2025-07-27 23:07:54
+66106,Michael Davis,"56 Pine Road, Galway",LEGAL,HOLD FO,2025-07-27 15:06:22
+69791,Michael Rodriguez,"160 Maple Avenue, Belfast",COLLECTIONS,PRIME,2025-07-27 02:08:38
+79521,Sophia Jones,"196 Sunset Boulevard, Cork",LEGAL,HOLD FO,2025-07-25 19:45:54
+74428,Laura Martinez,"15 Cedar Lane, Kilkenny",LEGAL,LEG VERIF 1,2025-07-24 06:09:40
+89082,Michael Smith,"188 Hillcrest Road, Belfast",LEGAL,LEG_TIT,2025-07-23 12:12:35
+40733,Daniel Miller,"77 Cedar Lane, Belfast",COLLECTIONS,CASSIST2,2025-07-22 08:52:14
+53017,Daniel Smith,"120 Hillcrest Road, Belfast",LEGAL,LEG VERIF 2,2025-07-20 22:18:57
+47450,Olivia Smith,"2 Cedar Lane, Limerick",LEGAL,LEG VERIF 2,2025-07-20 18:20:55
+66138,John Jones,"170 Hillcrest Road, Sligo",COLLECTIONS,PRIME_D,2025-07-20 04:09:21
+13787,Laura Wilson,"88 Elm Street, Cork",COLLECTIONS,PRIME_D,2025-07-19 22:46:47
+95230,Sophia Rodriguez,"48 Sunset Boulevard, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-07-19 16:01:43
+31172,Olivia Smith,"102 Sunset Boulevard, Dublin",LEGAL,LEG_TIT,2025-07-19 11:12:14
+33057,Olivia Jones,"21 Hillcrest Road, Cork",COLLECTIONS,PRIME_D,2025-07-16 21:24:37
+15680,John Miller,"125 Sunset Boulevard, Sligo",LEGAL,LEG_NOT,2025-07-16 01:45:15
+34650,Daniel Miller,"37 Elm Street, Belfast",COLLECTIONS,CASSIST2,2025-07-15 19:12:18
+79212,Sophia Rodriguez,"177 Oak Street, Belfast",LEGAL,LEG_TIT,2025-07-15 15:10:50
+87459,Alex Jones,"102 Cedar Lane, Belfast",LEGAL,LEG VERIF 1,2025-07-14 09:10:37
+48786,Sophia Martinez,"56 Hillcrest Road, Dublin",COLLECTIONS,CANCEL4,2025-07-13 07:01:19
+89946,John Brown,"125 Maple Avenue, Cork",COLLECTIONS,CANCEL4,2025-07-13 03:26:13
+37798,Sarah Wilson,"54 Elm Street, Cork",COLLECTIONS,TELSOLUTIONS4,2025-07-12 07:01:54
+46588,Laura Miller,"68 Cedar Lane, Dublin",COLLECTIONS,CANCEL2,2025-07-12 05:31:10
+49999,James Miller,"47 Riverside Drive, Limerick",LEGAL,LEG VERIF 1,2025-07-10 14:15:04
+69313,Alex Davis,"143 Riverside Drive, Cork",LEGAL,LEG_TIT,2025-07-10 10:30:35
+47984,Sarah Brown,"111 Riverside Drive, Kilkenny",COLLECTIONS,TELSOLUTIONS4,2025-07-10 02:28:05
+84845,Sarah Rodriguez,"89 Riverside Drive, Waterford",LEGAL,LEG_TIT,2025-07-09 16:01:13
+46494,Laura Johnson,"178 Cedar Lane, Sligo",LEGAL,LEG_NOT,2025-07-09 13:50:06
+49823,Alex Jones,"1 Maple Avenue, Belfast",COLLECTIONS,PAY OVER,2025-07-06 07:30:23
+89612,Daniel Jones,"194 Cedar Lane, Cork",COLLECTIONS,CANCEL2,2025-07-06 05:24:19
+93257,Daniel Williams,"50 Riverside Drive, Sligo",LEGAL,LEG VERIF 1,2025-07-05 23:13:28
+33687,Michael Wilson,"175 Pine Road, Belfast",COLLECTIONS,TELSOLUTIONS1,2025-07-05 06:10:11
+70437,Olivia Miller,"185 Oak Street, Belfast",COLLECTIONS,CASSIST2,2025-07-04 22:26:45
+80893,Alex Wilson,"36 Cedar Lane, Sligo",COLLECTIONS,PAY OVER,2025-07-04 01:25:12
+16198,Laura Williams,"167 Elm Street, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-07-03 14:34:27
+66158,Emma Martinez,"99 Cedar Lane, Waterford",COLLECTIONS,CASSIST2,2025-07-02 11:05:24
+59344,Olivia Jones,"160 Sunset Boulevard, Limerick",COLLECTIONS,PRIME,2025-07-02 02:58:34
+57819,John Garcia,"141 Elm Street, Sligo",COLLECTIONS,CANCEL4,2025-07-02 00:58:51
+54885,Olivia Williams,"53 Riverside Drive, Galway",COLLECTIONS,CANCEL4,2025-07-01 23:44:19
+85043,Sarah Rodriguez,"103 Cedar Lane, Cork",LEGAL,LEG VERIF 1,2025-06-30 16:56:18
+74228,Sarah Martinez,"44 Sunset Boulevard, Sligo",LEGAL,LEG VERIF 1,2025-06-30 16:00:42
+32687,Michael Wilson,"97 Cedar Lane, Dublin",COLLECTIONS,TELSOLUTIONS1,2025-06-29 15:30:27
+57417,Daniel Smith,"175 Hillcrest Road, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-06-29 00:53:02
+81634,David Jones,"195 Hillcrest Road, Dublin",LEGAL,LEG_TIT,2025-06-27 19:54:40
+32252,Michael Brown,"111 Elm Street, Belfast",LEGAL,LEG VERIF 2,2025-06-26 10:35:14
+58120,Alex Jones,"138 Riverside Drive, Kilkenny",COLLECTIONS,PAY OVER,2025-06-26 03:10:58
+48880,Alex Martinez,"85 Pine Road, Kilkenny",LEGAL,LEG_NOT,2025-06-24 16:31:52
+54718,Emma Davis,"115 Oak Street, Sligo",COLLECTIONS,CANCEL2,2025-06-24 16:06:13
+47801,John Johnson,"44 Cedar Lane, Dublin",LEGAL,LEG_TIT,2025-06-23 19:11:59
+39313,John Jones,"90 Riverside Drive, Waterford",LEGAL,LEG VERIF 2,2025-06-23 11:30:52
+44286,Sophia Davis,"160 Cedar Lane, Cork",LEGAL,HOLD FO,2025-06-22 10:14:42
+45571,Emma Martinez,"93 Cedar Lane, Limerick",LEGAL,HOLD FO,2025-06-20 20:45:36
+57726,John Davis,"22 Cedar Lane, Belfast",COLLECTIONS,CANCEL4,2025-06-20 20:32:27
+63223,Daniel Smith,"39 Oak Street, Kilkenny",COLLECTIONS,CANCEL2,2025-06-20 15:20:36
+88213,David Williams,"8 Pine Road, Kilkenny",LEGAL,LEG_NOT,2025-06-19 19:07:38
+25633,Daniel Williams,"32 Sunset Boulevard, Sligo",COLLECTIONS,CANCEL4,2025-06-19 08:43:52
+17948,Alex Martinez,"128 Riverside Drive, Kilkenny",COLLECTIONS,CANCEL2,2025-06-17 17:16:00
+81675,Alex Smith,"53 Maple Avenue, Kilkenny",LEGAL,LEG_TIT,2025-06-16 20:17:00
+40079,Sarah Wilson,"112 Elm Street, Belfast",LEGAL,LEG_NOT,2025-06-16 18:34:45
+40987,Sophia Martinez,"72 Pine Road, Cork",COLLECTIONS,TELSOLUTIONS1,2025-06-14 08:52:01
+50973,Emma Miller,"128 Maple Avenue, Galway",COLLECTIONS,CASSIST2,2025-06-11 18:17:23
+13356,James Jones,"85 Cedar Lane, Cork",LEGAL,LEG VERIF 1,2025-06-09 15:01:11
+98794,Sarah Martinez,"10 Maple Avenue, Cork",LEGAL,LEG_NOT,2025-06-09 13:21:24
+75723,Olivia Williams,"141 Pine Road, Waterford",COLLECTIONS,TELSOLUTIONS1,2025-06-08 01:06:20
+99694,Sophia Rodriguez,"10 Elm Street, Belfast",COLLECTIONS,CANCEL4,2025-06-07 18:49:23
+63538,Alex Brown,"134 Hillcrest Road, Cork",COLLECTIONS,PRIME,2025-06-07 16:58:00
+91558,Sophia Rodriguez,"139 Riverside Drive, Galway",COLLECTIONS,CASSIST2,2025-06-06 16:58:30
+65773,James Miller,"140 Riverside Drive, Kilkenny",COLLECTIONS,PRIME,2025-06-06 12:04:26
+26514,Sophia Smith,"135 Sunset Boulevard, Limerick",LEGAL,HOLD FO,2025-06-06 04:50:02
+87813,Olivia Johnson,"55 Hillcrest Road, Galway",LEGAL,LEG VERIF 2,2025-06-04 00:33:24
+94928,John Williams,"19 Pine Road, Belfast",COLLECTIONS,PRIME_D,2025-05-31 17:21:11
+34108,Laura Jones,"183 Pine Road, Galway",COLLECTIONS,PRIME,2025-05-31 12:30:52
+29593,Laura Jones,"9 Cedar Lane, Dublin",COLLECTIONS,CASSIST2,2025-05-31 09:46:06
+46986,James Martinez,"81 Hillcrest Road, Belfast",LEGAL,LEG_NOT,2025-05-30 22:44:51
+54549,Olivia Miller,"41 Hillcrest Road, Kilkenny",LEGAL,HOLD FO,2025-05-30 22:19:17
+52087,Maria Brown,"120 Hillcrest Road, Belfast",LEGAL,LEG VERIF 2,2025-05-30 18:32:01
+61550,Maria Brown,"98 Riverside Drive, Galway",COLLECTIONS,CANCEL4,2025-05-29 08:50:03
+55992,John Miller,"18 Sunset Boulevard, Galway",COLLECTIONS,TELSOLUTIONS4,2025-05-28 23:48:49
+19086,Laura Brown,"88 Cedar Lane, Sligo",LEGAL,LEG VERIF 1,2025-05-28 13:29:02
+54341,Michael Davis,"164 Maple Avenue, Belfast",LEGAL,HOLD FO,2025-05-26 18:13:04
+58064,Emma Williams,"123 Elm Street, Waterford",COLLECTIONS,CANCEL2,2025-05-24 16:43:57
+83943,David Wilson,"188 Cedar Lane, Belfast",COLLECTIONS,PAY OVER,2025-05-22 12:37:12
+84118,Michael Jones,"56 Maple Avenue, Waterford",COLLECTIONS,PRIME_D,2025-05-21 02:42:40
+95948,James Davis,"45 Riverside Drive, Cork",COLLECTIONS,PRIME_D,2025-05-20 23:38:23
+36810,Maria Martinez,"81 Riverside Drive, Belfast",COLLECTIONS,CASSIST2,2025-05-20 04:03:49
+63848,Emma Williams,"57 Oak Street, Limerick",LEGAL,LEG VERIF 1,2025-05-18 09:13:55
+18838,Alex Martinez,"163 Elm Street, Limerick",COLLECTIONS,TELSOLUTIONS1,2025-05-17 09:01:23
+96772,Laura Brown,"127 Oak Street, Dublin",LEGAL,LEG VERIF 1,2025-05-14 16:23:04
+58473,Sophia Brown,"162 Elm Street, Galway",COLLECTIONS,TELSOLUTIONS1,2025-05-14 02:14:08
+67687,Maria Martinez,"196 Riverside Drive, Belfast",COLLECTIONS,CANCEL4,2025-05-13 21:34:47
+30496,John Wilson,"28 Riverside Drive, Galway",LEGAL,LEG_NOT,2025-05-10 07:53:43
+84211,John Garcia,"23 Maple Avenue, Dublin",COLLECTIONS,CANCEL2,2025-05-09 18:21:19
+70180,Michael Garcia,"19 Oak Street, Galway",COLLECTIONS,CANCEL4,2025-05-09 11:56:56
+66755,Laura Martinez,"93 Elm Street, Sligo",LEGAL,LEG_NOT,2025-05-06 04:19:30
+82526,John Davis,"136 Riverside Drive, Galway",LEGAL,HOLD FO,2025-05-06 03:59:46
+94606,Sophia Davis,"154 Elm Street, Waterford",COLLECTIONS,CANCEL2,2025-05-06 01:19:56
+97918,Daniel Smith,"123 Riverside Drive, Sligo",LEGAL,LEG VERIF 2,2025-05-03 02:28:57
+88706,Laura Williams,"49 Elm Street, Kilkenny",LEGAL,HOLD FO,2025-05-01 13:23:55
+41740,John Johnson,"78 Cedar Lane, Dublin",LEGAL,LEG_NOT,2025-04-28 03:33:29
+40540,Daniel Martinez,"168 Pine Road, Cork",COLLECTIONS,PAY OVER,2025-04-27 11:48:19
+54765,Daniel Johnson,"88 Maple Avenue, Galway",LEGAL,LEG_TIT,2025-04-27 05:05:58
+97280,Maria Wilson,"104 Oak Street, Galway",LEGAL,LEG VERIF 1,2025-04-26 16:53:24
+55558,James Wilson,"110 Sunset Boulevard, Sligo",COLLECTIONS,PAY OVER,2025-04-26 07:12:18
+66216,Sophia Smith,"182 Pine Road, Limerick",LEGAL,LEG VERIF 1,2025-04-26 05:35:38
+55200,Maria Johnson,"134 Elm Street, Galway",COLLECTIONS,CANCEL2,2025-04-22 22:45:55
+77145,Michael Williams,"7 Cedar Lane, Cork",COLLECTIONS,CANCEL2,2025-04-21 15:09:19
+39453,James Smith,"166 Cedar Lane, Limerick",LEGAL,LEG VERIF 2,2025-04-21 13:02:29
+28382,Daniel Miller,"64 Maple Avenue, Kilkenny",LEGAL,LEG_NOT,2025-04-17 17:10:55
+23982,James Jones,"81 Pine Road, Kilkenny",LEGAL,HOLD FO,2025-04-09 17:45:35
+62692,Maria Miller,"186 Maple Avenue, Sligo",COLLECTIONS,TELSOLUTIONS4,2025-04-09 17:08:12
+86086,Laura Garcia,"68 Pine Road, Sligo",LEGAL,HOLD FO,2025-04-08 19:01:35
+20233,Michael Davis,"60 Riverside Drive, Belfast",COLLECTIONS,PRIME_D,2025-04-08 17:55:05
+13989,Sophia Rodriguez,"95 Cedar Lane, Dublin",COLLECTIONS,PAY OVER,2025-04-08 14:18:06
+48388,Alex Smith,"63 Hillcrest Road, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-04-08 08:53:41
+94956,Alex Jones,"144 Riverside Drive, Limerick",COLLECTIONS,TELSOLUTIONS4,2025-04-03 20:18:16
+70629,Michael Rodriguez,"172 Oak Street, Belfast",COLLECTIONS,CANCEL2,2025-03-31 13:37:28
+47808,James Garcia,"200 Elm Street, Belfast",LEGAL,LEG_NOT,2025-03-30 12:12:48
+26918,Alex Miller,"81 Hillcrest Road, Belfast",COLLECTIONS,TELSOLUTIONS1,2025-03-30 05:49:38
+85241,Emma Brown,"57 Maple Avenue, Kilkenny",LEGAL,LEG VERIF 1,2025-03-27 10:39:40
+91142,Michael Rodriguez,"159 Pine Road, Waterford",COLLECTIONS,CASSIST2,2025-03-27 00:47:16
+30531,Sarah Garcia,"107 Sunset Boulevard, Waterford",LEGAL,LEG_TIT,2025-03-25 04:45:37
+38899,Laura Smith,"119 Sunset Boulevard, Waterford",LEGAL,LEG VERIF 2,2025-03-24 18:24:19
+16913,Laura Smith,"142 Riverside Drive, Cork",LEGAL,HOLD FO,2025-03-24 17:13:45
+55030,Olivia Martinez,"8 Elm Street, Sligo",LEGAL,HOLD FO,2025-03-24 02:54:16
+25635,David Martinez,"75 Maple Avenue, Galway",LEGAL,LEG_NOT,2025-03-20 15:49:14
+13206,Michael Brown,"71 Hillcrest Road, Sligo",LEGAL,LEG_TIT,2025-03-19 23:56:32
+40856,Alex Rodriguez,"39 Elm Street, Sligo",LEGAL,LEG VERIF 2,2025-03-19 13:42:39
+89637,Olivia Smith,"50 Cedar Lane, Dublin",COLLECTIONS,PRIME,2025-03-19 09:55:07
+24815,Laura Garcia,"134 Riverside Drive, Kilkenny",COLLECTIONS,CASSIST2,2025-03-19 09:36:41
+93809,Sophia Brown,"68 Riverside Drive, Dublin",LEGAL,LEG VERIF 1,2025-03-17 10:27:15
+91173,Sarah Wilson,"18 Pine Road, Cork",LEGAL,HOLD FO,2025-03-14 09:52:45
+29210,David Brown,"69 Oak Street, Kilkenny",LEGAL,LEG VERIF 2,2025-03-13 17:37:05
+60199,Sophia Brown,"114 Sunset Boulevard, Limerick",COLLECTIONS,PRIME,2025-03-09 07:15:36
+73332,Laura Miller,"138 Elm Street, Galway",COLLECTIONS,TELSOLUTIONS4,2025-03-05 15:47:16
+86494,Laura Jones,"188 Sunset Boulevard, Dublin",LEGAL,LEG_NOT,2025-03-05 01:00:45
+82735,James Smith,"105 Riverside Drive, Limerick",COLLECTIONS,TELSOLUTIONS1,2025-03-05 00:33:56
+62377,Olivia Brown,"156 Pine Road, Sligo",COLLECTIONS,CASSIST2,2025-03-02 18:57:36
+96425,Sophia Martinez,"142 Elm Street, Galway",COLLECTIONS,TELSOLUTIONS4,2025-03-02 17:49:06
+32832,Sophia Davis,"68 Sunset Boulevard, Limerick",COLLECTIONS,CASSIST2,2025-02-28 06:34:35
+87394,Daniel Smith,"142 Sunset Boulevard, Waterford",COLLECTIONS,CANCEL2,2025-02-27 20:22:08
+42371,David Williams,"102 Elm Street, Belfast",COLLECTIONS,CANCEL2,2025-02-27 08:01:43
+68436,Emma Johnson,"189 Oak Street, Cork",LEGAL,LEG VERIF 1,2025-02-26 19:03:17
+36459,Sarah Williams,"52 Oak Street, Belfast",LEGAL,LEG VERIF 2,2025-02-26 15:00:40
+85922,John Rodriguez,"94 Pine Road, Sligo",COLLECTIONS,PAY OVER,2025-02-24 14:24:35
+31463,Sarah Garcia,"113 Hillcrest Road, Galway",COLLECTIONS,CASSIST2,2025-02-24 14:16:44
+21698,Emma Miller,"48 Cedar Lane, Dublin",COLLECTIONS,TELSOLUTIONS1,2025-02-24 01:37:01
+92829,Michael Jones,"2 Sunset Boulevard, Kilkenny",COLLECTIONS,CANCEL2,2025-02-22 15:04:35
+36291,David Davis,"39 Elm Street, Dublin",COLLECTIONS,PAY OVER,2025-02-21 13:46:04
+39966,Alex Johnson,"2 Riverside Drive, Limerick",LEGAL,HOLD FO,2025-02-21 03:47:21
+77521,Michael Martinez,"104 Sunset Boulevard, Galway",COLLECTIONS,CANCEL2,2025-02-18 23:09:10
+10180,Olivia Davis,"3 Elm Street, Limerick",COLLECTIONS,TELSOLUTIONS1,2025-02-18 07:51:39
+96035,Laura Garcia,"59 Maple Avenue, Sligo",LEGAL,LEG VERIF 2,2025-02-16 04:45:36
+23780,David Williams,"197 Hillcrest Road, Cork",COLLECTIONS,PRIME_D,2025-02-14 17:38:33
+16402,Sarah Rodriguez,"146 Maple Avenue, Limerick",COLLECTIONS,CANCEL4,2025-02-13 20:42:32
+21418,Sarah Miller,"81 Riverside Drive, Galway",LEGAL,HOLD FO,2025-02-11 05:12:44
+78416,Laura Wilson,"31 Hillcrest Road, Limerick",LEGAL,LEG VERIF 1,2025-02-11 03:00:24
+81029,Michael Garcia,"163 Elm Street, Waterford",COLLECTIONS,CASSIST2,2025-02-05 02:45:11
+65156,Sarah Smith,"138 Elm Street, Galway",COLLECTIONS,CASSIST2,2025-02-04 14:57:01
+73556,Emma Rodriguez,"154 Oak Street, Belfast",COLLECTIONS,CANCEL4,2025-01-31 09:04:18
+60001,Alex Brown,"57 Cedar Lane, Kilkenny",LEGAL,HOLD FO,2025-01-27 01:17:44
+78353,John Rodriguez,"87 Oak Street, Galway",LEGAL,LEG VERIF 1,2025-01-22 23:35:05
+91099,John Brown,"171 Elm Street, Belfast",LEGAL,HOLD FO,2025-01-17 15:13:09
+60048,Sophia Williams,"132 Hillcrest Road, Waterford",COLLECTIONS,TELSOLUTIONS4,2025-01-17 00:11:35
+92669,John Davis,"72 Pine Road, Kilkenny",LEGAL,LEG VERIF 1,2025-01-14 14:47:07
+38621,John Wilson,"37 Maple Avenue, Dublin",COLLECTIONS,TELSOLUTIONS1,2025-01-13 22:39:23
+29623,James Smith,"134 Riverside Drive, Waterford",COLLECTIONS,PAY OVER,2025-01-13 13:42:04
+39776,Maria Davis,"113 Maple Avenue, Kilkenny",COLLECTIONS,CASSIST2,2025-01-12 00:13:32
+46155,Sophia Smith,"130 Cedar Lane, Galway",LEGAL,HOLD FO,2025-01-11 22:39:42
+33783,Emma Garcia,"158 Cedar Lane, Belfast",LEGAL,LEG_TIT,2025-01-08 10:23:35
+82007,Sarah Williams,"99 Oak Street, Cork",LEGAL,LEG VERIF 1,2025-01-06 17:13:30
+83652,Maria Brown,"121 Elm Street, Limerick",COLLECTIONS,PRIME,2025-01-02 12:40:52
+10474,John Rodriguez,"95 Elm Street, Cork",COLLECTIONS,TELSOLUTIONS1,2025-01-01 08:37:12
+84640,Olivia Smith,"131 Pine Road, Sligo",COLLECTIONS,TELSOLUTIONS1,2024-12-30 06:46:26
+55886,Daniel Jones,"57 Maple Avenue, Belfast",COLLECTIONS,CASSIST2,2024-12-28 19:09:44
+87432,John Martinez,"107 Pine Road, Dublin",COLLECTIONS,TELSOLUTIONS1,2024-12-28 17:07:45
+24213,Alex Williams,"139 Elm Street, Belfast",COLLECTIONS,CANCEL4,2024-12-26 07:41:25
+67303,Laura Smith,"145 Cedar Lane, Belfast",COLLECTIONS,TELSOLUTIONS1,2024-12-20 10:40:54
+47857,James Garcia,"133 Cedar Lane, Dublin",LEGAL,HOLD FO,2024-12-20 07:26:50
+91001,Maria Martinez,"127 Maple Avenue, Waterford",COLLECTIONS,CASSIST2,2024-12-20 05:16:06
+52219,David Davis,"157 Oak Street, Kilkenny",COLLECTIONS,CANCEL4,2024-12-20 04:59:56
+11254,Maria Brown,"48 Elm Street, Kilkenny",LEGAL,HOLD FO,2024-12-18 15:58:54
+58984,Daniel Brown,"123 Pine Road, Cork",COLLECTIONS,PRIME,2024-12-17 06:38:42
+60011,Daniel Garcia,"42 Maple Avenue, Dublin",LEGAL,LEG VERIF 2,2024-12-16 21:11:38
+77917,Laura Miller,"68 Hillcrest Road, Sligo",COLLECTIONS,CASSIST2,2024-12-09 06:27:15
+88654,Michael Rodriguez,"128 Oak Street, Kilkenny",COLLECTIONS,PRIME,2024-12-09 03:44:28
+13861,David Smith,"185 Maple Avenue, Dublin",LEGAL,LEG_TIT,2024-12-06 13:46:16

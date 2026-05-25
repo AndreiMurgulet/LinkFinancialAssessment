@@ -1,0 +1,21 @@
+TECHNICAL ASSESSMENT SOLUTION STEPS
+=====================================
+
+1. Created SQLite database and tables.
+2. Loaded accounts CSV file.
+3. Loaded all daily CSV files dynamically using glob.
+4. Loaded all monthly CSV files dynamically using glob.
+5. Combined all daily files into one DataFrame.
+6. Combined all monthly files into one DataFrame.
+7. Removed duplicate records.
+8. Removed invalid/null records.
+9. Parsed datetime and date columns.
+10. Loaded cleaned data into SQLite tables.
+11. Queried accounts with activity after 2025-01-01.
+12. Joined activity data with accounts table.
+13. Selected latest updates using ROW_NUMBER().
+14. Retrieved latest COLLECTIONS/LEGAL records.
+15. Measured query performance before optimization.
+16. Added indexes for performance improvement.
+17. Measured query performance after optimization.
+18. Exported final CSV and TXT outputs.
